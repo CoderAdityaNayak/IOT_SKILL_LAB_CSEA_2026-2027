@@ -1,4 +1,5 @@
 #LAB PROGRAM 2 ----- AMRUTHA & TEAM
+# IR + BUZZER + LDR ( Light Detection ) + LED 
 import RPi.GPIO as GPIO
 import time
 
